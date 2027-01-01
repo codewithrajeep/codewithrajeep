@@ -2,11 +2,11 @@
 
 <div align="center">
   <!-- Theme-aware banner -->
-  <picture>
+  <!-- <picture>
     <source media="(prefers-color-scheme: dark)" srcset="dark_mode_80.svg">
     <source media="(prefers-color-scheme: light)" srcset="light_mode_80.svg">
     <img alt="Rajeep Gadal - Backend Engineer" src="light_mode_80.svg" width="100%">
-  </picture>
+  </picture> -->
   
   <br>
   
